@@ -24,4 +24,6 @@
 
 ### Tentative
 
-#### state reuse/information reuse: complexity vs duplication vs. customization
+#### Feature duplication, reusable shared data structures, protocol overload, & operational optimization (30 min)
+
+state reuse/information reuse: complexity vs duplication vs. customization
