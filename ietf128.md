@@ -18,7 +18,8 @@
 
 ### State of OPS Nation (20 min)
 
-* tbc
+* DNSOP (tbc)
+* NMOP (tbc)
 
 ### TBC (pres, .. min)
 
